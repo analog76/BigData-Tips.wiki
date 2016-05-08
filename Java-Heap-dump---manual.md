@@ -1,7 +1,7 @@
 There are 2 ways we can get Java heap dump.
 
-Manual heap dump generation  on demand
- Generate heap dump programmatically when it  throws OOM.
+*  Manual heap dump generation  on demand
+*  Generate heap dump programmatically when it  throws OOM.
 
 Manual heap dump generation
 
