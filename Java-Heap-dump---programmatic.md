@@ -8,6 +8,6 @@ If you are using it in the env variable .
 
 Add the environment variable in the java execution path. 
 
-    java --<jar file> <main class>   HEAP_OPTS.
+    java --<jar file> <main class>   $HEAP_OPTS.
 
 When the applications fails due to out of memory exception, it will create a dump in the /tmp path. You can analyze it using     eclipse memory analyzer tool.
